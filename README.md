@@ -13,8 +13,8 @@ RealTime-Location-Tracker/
 ├── views/
 │   └── index.ejs    # Renders the map UI
 └── package.json
+```
 
----
 
 ## 🔁 App Flow
 
